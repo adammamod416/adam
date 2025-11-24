@@ -1,0 +1,8 @@
+{
+  "name": "Al-Mubdi' AI Studio",
+  "description": "An advanced AI suite for Arabic creators featuring Image Editing, Veo Video Generation, Live Voice Chat, and Smart Search.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
